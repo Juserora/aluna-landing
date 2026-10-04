@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aluna — Tu negocio responde solo</title>
+<meta name="description" content="Agente de IA sobre WhatsApp para PYMEs colombianas: responde con los datos reales de tu negocio, agenda citas verificadas contra tu calendario y no inventa nada.">
+<meta property="og:title" content="Aluna — Tu negocio responde solo">
+<meta property="og:description" content="Agente de IA sobre WhatsApp + CRM para PYMEs colombianas. Responde, agenda y no inventa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A1628'/%3E%3Cpath d='M8 24 16 8l8 16h-5l-3-7-3 7z' fill='%2310B981'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a class="nav-logo" href="#inicio">ALUNA<span class="nav-dot">▲</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#que-hace">Qué hace</a>
+    <a href="#precios">Precios</a>
+    <a href="#para-quien">Para quién</a>
+    <a href="#faq">Preguntas</a>
+  </nav>
+  <a class="nav-cta" href="#contacto">Hablemos</a>
+  <button class="nav-burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ============ 1 · HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <p class="eyebrow">AGENTE DE IA · WHATSAPP · COLOMBIA</p>
+      <h1 class="hero-title">TU NEGOCIO<br>RESPONDE<br><span class="esm">SOLO.</span></h1>
+      <p class="hero-sub">Un agente de IA que atiende tu WhatsApp las 24 horas: responde con los datos reales de tu negocio, agenda citas verificadas contra tu calendario y <strong>no inventa nada</strong>.</p>
+
+      <div class="hero-versus reveal" id="versus">
+        <div class="versus-col">
+          <span class="versus-label">ALUNA, AL MES</span>
+          <span class="versus-num esm" data-count="1000000" data-prefix="$">$0</span>
+          <span class="versus-note">atiende 24/7, nunca renuncia</span>
+        </div>
+        <div class="versus-x" aria-hidden="true">VS</div>
+        <div class="versus-col">
+          <span class="versus-label">UN EMPLEADO EQUIVALENTE</span>
+          <span class="versus-num dim" data-count="2800000" data-prefix="$">$0</span>
+          <span class="versus-note">un turno, con prestaciones</span>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#contacto">Quiero verlo en mi negocio</a>
+        <a class="btn btn-ghost" href="#como-funciona">Cómo funciona ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- Simulación de WhatsApp escribiéndose sola -->
+      <div class="phone" aria-label="Simulación de una conversación real por WhatsApp">
+        <div class="phone-top">
+          <span class="phone-avatar">R</span>
+          <div>
+            <span class="phone-name">Restaurante — Agente Aluna</span>
+            <span class="phone-status">en línea</span>
+          </div>
+        </div>
+        <div class="phone-chat" id="chat"></div>
+        <div class="phone-bar"><span>La conversación se escribe sola — así se ve en vivo.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>1.067 TESTS AUTOMATIZADOS</span><span class="t-sep">▲</span>
+    <span>~3.000 TURNOS ADVERSARIALES DE PRUEBA</span><span class="t-sep">▲</span>
+    <span>PROBADO EN 5 VERTICALES DE NEGOCIO</span><span class="t-sep">▲</span>
+    <span>NO INVENTA PRECIOS</span><span class="t-sep">▲</span>
+    <span>AGENDA VERIFICADA CONTRA CALENDARIO REAL</span><span class="t-sep">▲</span>
+    <span>1.067 TESTS AUTOMATIZADOS</span><span class="t-sep">▲</span>
+    <span>~3.000 TURNOS ADVERSARIALES DE PRUEBA</span><span class="t-sep">▲</span>
+    <span>PROBADO EN 5 VERTICALES DE NEGOCIO</span><span class="t-sep">▲</span>
+    <span>NO INVENTA PRECIOS</span><span class="t-sep">▲</span>
+    <span>AGENDA VERIFICADA CONTRA CALENDARIO REAL</span><span class="t-sep">▲</span>
+  </div>
+</div>
+
+<!-- ============ 2 · CÓMO FUNCIONA ============ -->
+<section class="section" id="como-funciona">
+  <div class="section-head reveal">
+    <p class="eyebrow">EL FLUJO</p>
+    <h2 class="section-title">CÓMO <span class="esm">FUNCIONA</span></h2>
+  </div>
+  <div class="steps">
+    <div class="step reveal">
+      <span class="step-num">01</span>
+      <h3>EL CLIENTE ESCRIBE</h3>
+      <p>A tu WhatsApp de siempre, a cualquier hora. "¿Cuánto cuesta?", "¿Tienen turno el sábado?"</p>
+      <svg class="step-line" viewBox="0 0 100 12" aria-hidden="true"><path d="M0 6 H88 l-8 -5 m8 5 l-8 5" /></svg>
+    </div>
+    <div class="step reveal">
+      <span class="step-num">02</span>
+      <h3>EL AGENTE RESPONDE</h3>
+      <p>Con el conocimiento de TU negocio: tus precios, tus horarios, tus políticas. Nada genérico.</p>
+      <svg class="step-line" viewBox="0 0 100 12" aria-hidden="true"><path d="M0 6 H88 l-8 -5 m8 5 l-8 5" /></svg>
+    </div>
+    <div class="step reveal">
+      <span class="step-num">03</span>
+      <h3>AGENDA</h3>
+      <p>Verifica disponibilidad contra tu calendario real antes de confirmar. Solo ofrece horarios que existen.</p>
+      <svg class="step-line" viewBox="0 0 100 12" aria-hidden="true"><path d="M0 6 H88 l-8 -5 m8 5 l-8 5" /></svg>
+    </div>
+    <div class="step reveal">
+      <span class="step-num">04</span>
+      <h3>QUEDA EN EL CRM</h3>
+      <p>Cada interesado queda registrado: quién escribió, qué quería, en qué va. Nada se pierde en el chat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 · QUÉ HACE ============ -->
+<section class="section section-alt" id="que-hace">
+  <div class="section-head reveal">
+    <p class="eyebrow">CAPACIDADES</p>
+    <h2 class="section-title">QUÉ <span class="esm">HACE</span></h2>
+  </div>
+
+  <div class="feature-hero reveal">
+    <div class="feature-hero-tag">EL DIFERENCIAL</div>
+    <h3>ANTI-INVENCIÓN:<br>SI NO LO SABE, <span class="esm">NO LO INVENTA.</span></h3>
+    <p>Cada cifra que el agente responde —precios, duraciones, porcentajes— se verifica <em>en código</em> contra los documentos de tu negocio antes de enviarse. Una cifra que no está respaldada se bloquea y el agente lo dice honesto: "ese dato te lo confirmo con el equipo". Dar un precio falso en nombre de tu negocio no es una opción.</p>
+    <div class="feature-hero-stats">
+      <div><span class="fh-num" data-count="1067">0</span><span class="fh-label">tests automatizados</span></div>
+      <div><span class="fh-num" data-count="3000" data-prefix="~">0</span><span class="fh-label">turnos adversariales de prueba</span></div>
+      <div><span class="fh-num" data-count="5">0</span><span class="fh-label">verticales de negocio probadas</span></div>
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="feature reveal">
+      <h4>CONOCE TU NEGOCIO</h4>
+      <p>Subes el PDF con tu información —menú, servicios, precios, políticas— y el agente responde desde ahí. Se actualiza cuando tú lo actualizas.</p>
+    </div>
+    <div class="feature reveal">
+      <h4>AGENDAMIENTO VERIFICADO</h4>
+      <p>Conectado a Google Calendar: revisa la disponibilidad real antes de ofrecer un horario y solo confirma citas que de verdad quedaron agendadas.</p>
+    </div>
+    <div class="feature reveal">
+      <h4>CRM INTEGRADO</h4>
+      <p>Pipeline de ventas, interesados y clientes en un panel web. Las conversaciones de WhatsApp alimentan el CRM solas.</p>
+    </div>
+    <div class="feature reveal">
+      <h4>ERP EN CAMINO</h4>
+      <p>Inventario, órdenes y cuentas de cobro, en el mismo panel. En construcción sobre la misma base.</p>
+    </div>
+    <div class="feature reveal">
+      <h4>SABE CUÁNDO CALLARSE</h4>
+      <p>Temas sensibles, un cliente que pide hablar con una persona, o algo que no sabe: pasa la conversación a tu equipo con el contexto completo.</p>
+    </div>
+  </div>
+
+  <!-- Contenedores de video (pendientes de grabación) -->
+  <div class="videos reveal">
+    <figure class="video-slot">
+      <div class="video-ph" role="img" aria-label="Video pendiente: el panel de Aluna en uso">
+        <span class="video-ph-icon">▶</span>
+        <span>VIDEO · EL PANEL EN USO</span>
+        <small>pendiente de grabación</small>
+      </div>
+      <figcaption>El panel: chats, CRM y configuración del agente.</figcaption>
+    </figure>
+    <figure class="video-slot">
+      <div class="video-ph" role="img" aria-label="Video pendiente: una conversación real con el agente">
+        <span class="video-ph-icon">▶</span>
+        <span>VIDEO · CONVERSACIÓN REAL</span>
+        <small>pendiente de grabación</small>
+      </div>
+      <figcaption>Una conversación real: pregunta, respuesta y cita agendada.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 4 · PRECIOS ============ -->
+<section class="section" id="precios">
+  <div class="section-head reveal">
+    <p class="eyebrow">SIN LETRA PEQUEÑA</p>
+    <h2 class="section-title">PRE<span class="esm">CIOS</span></h2>
+  </div>
+  <div class="plans">
+    <div class="plan reveal">
+      <h3 class="plan-name">AGENTE</h3>
+      <p class="plan-price"><span class="plan-cop">$500.000</span><span class="plan-per">COP / mes</span></p>
+      <ul class="plan-list">
+        <li>Agente de IA en tu WhatsApp, 24/7</li>
+        <li>Responde con el conocimiento de tu negocio (tu PDF)</li>
+        <li>Agendamiento verificado contra Google Calendar</li>
+        <li>Anti-invención: ninguna cifra sin respaldo</li>
+        <li>Pasa a tu equipo lo que no puede resolver</li>
+      </ul>
+      <a class="btn btn-ghost btn-block" href="#contacto">Empezar con Agente</a>
+    </div>
+    <div class="plan plan-featured reveal">
+      <span class="plan-badge">RECOMENDADO</span>
+      <h3 class="plan-name">NEGOCIO</h3>
+      <p class="plan-price"><span class="plan-cop">$900.000</span><span class="plan-per">COP / mes</span></p>
+      <ul class="plan-list">
+        <li><strong>Todo lo del plan Agente</strong></li>
+        <li>CRM completo: pipeline, interesados, negocios, clientes</li>
+        <li>Los chats de WhatsApp alimentan el CRM automáticamente</li>
+        <li>Historial de cada cliente en un solo lugar</li>
+        <li>Panel web para tu equipo</li>
+      </ul>
+      <a class="btn btn-solid btn-block" href="#contacto">Empezar con Negocio</a>
+    </div>
+  </div>
+  <p class="plans-note reveal">Sin permanencia mínima. El montaje se hace contigo, paso a paso.</p>
+</section>
+
+<!-- ============ 5 · PARA QUIÉN ============ -->
+<section class="section section-alt" id="para-quien">
+  <div class="section-head reveal">
+    <p class="eyebrow">PROBADO EN 5 VERTICALES</p>
+    <h2 class="section-title">PARA <span class="esm">QUIÉN</span></h2>
+  </div>
+  <div class="verticals">
+    <div class="vertical reveal">
+      <span class="vertical-icon" aria-hidden="true">BR</span>
+      <h4>BAR</h4>
+      <p>Carta, eventos, reservas de mesa y grupos grandes sin colgar el teléfono.</p>
+    </div>
+    <div class="vertical reveal">
+      <span class="vertical-icon" aria-hidden="true">SP</span>
+      <h4>SPA</h4>
+      <p>Precios de cada servicio, citas agendadas solas y recordatorio de políticas.</p>
+    </div>
+    <div class="vertical reveal">
+      <span class="vertical-icon" aria-hidden="true">RT</span>
+      <h4>RESTAURANTE</h4>
+      <p>Menú del día, reservas con número de personas y domicilios informados al instante.</p>
+    </div>
+    <div class="vertical reveal">
+      <span class="vertical-icon" aria-hidden="true">VT</span>
+      <h4>VETERINARIA</h4>
+      <p>Citas, qué especies atiendes, y derivación seria cuando hay una urgencia.</p>
+    </div>
+    <div class="vertical reveal">
+      <span class="vertical-icon" aria-hidden="true">MQ</span>
+      <h4>MAQUINARIA B2B</h4>
+      <p>Cotizaciones de venta y arriendo sin confundir la una con la otra. Tono formal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6 · FAQ ============ -->
+<section class="section" id="faq">
+  <div class="section-head reveal">
+    <p class="eyebrow">RESPUESTAS HONESTAS</p>
+    <h2 class="section-title">PREGUNTAS <span class="esm">FRECUENTES</span></h2>
+  </div>
+  <div class="faq-list reveal">
+    <details class="faq">
+      <summary>¿Tengo que cambiar mi número de WhatsApp?</summary>
+      <p>No. Aluna funciona sobre la API oficial de WhatsApp Business (Meta). Se conecta un número de empresa — puede ser el tuyo actual migrado a WhatsApp Business, o uno nuevo dedicado si lo prefieres. Te acompañamos en ese paso durante el montaje.</p>
+    </details>
+    <details class="faq">
+      <summary>¿Qué pasa si el bot no sabe algo?</summary>
+      <p>Lo dice. No inventa una respuesta para salir del paso: responde que ese dato lo confirma con el equipo, te deja la conversación marcada como "datos por confirmar", y si el cliente insiste o el tema es delicado, pasa el chat a una persona de tu equipo con el resumen de lo hablado.</p>
+    </details>
+    <details class="faq">
+      <summary>¿Qué pasa con los datos de mis clientes?</summary>
+      <p>Antes de conversar, el agente pide el consentimiento de tratamiento de datos (Habeas Data, Ley 1581). Si el cliente dice que no, se respeta y no se insiste. Los datos de cada negocio están aislados: tu información nunca se mezcla con la de otro cliente de Aluna.</p>
+    </details>
+    <details class="faq">
+      <summary>¿Cuánto tarda el montaje?</summary>
+      <p>Días, no meses. Lo esencial: conectar tu número de WhatsApp, subir el PDF con la información de tu negocio, conectar tu Google Calendar y definir la personalidad del agente desde el panel. Luego lo pruebas en un chat de ensayo antes de salir en vivo.</p>
+    </details>
+    <details class="faq">
+      <summary>¿Funciona con mi calendario?</summary>
+      <p>Funciona con Google Calendar. El agente consulta la disponibilidad real antes de ofrecer horarios y solo confirma una cita cuando quedó efectivamente creada en el calendario. Si usas otro calendario, escríbenos y lo evaluamos.</p>
+    </details>
+    <details class="faq">
+      <summary>¿Puedo intervenir yo en el chat?</summary>
+      <p>Sí. Desde el panel puedes pausar el bot en cualquier conversación, responder tú mismo, y reactivarlo cuando termines. El agente también te cede el turno solo: cuando el cliente pide hablar con una persona o cuando detecta un tema que debe manejar tu equipo.</p>
+    </details>
+    <details class="faq">
+      <summary>¿El bot entiende fotos?</summary>
+      <p>Sí: un cliente puede mandar una foto y el agente la interpreta para ayudar mejor (con límites sensatos: no lee documentos de identidad ni información financiera, y una imagen nunca cambia tus precios). Audios todavía no.</p>
+    </details>
+    <details class="faq">
+      <summary>¿Esto ya está probado?</summary>
+      <p>Honesto: todavía no tenemos clientes en producción — estás a tiempo de ser el primero, con acompañamiento directo del fundador. Lo que sí hay: 1.067 tests automatizados y ~3.000 turnos adversariales de prueba en 5 verticales de negocio, dedicados sobre todo a una cosa: que el agente no invente.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 7 · CONTACTO ============ -->
+<section class="section section-contact" id="contacto">
+  <div class="contact-box reveal">
+    <h2 class="contact-title">¿LO VEMOS EN<br><span class="esm">TU NEGOCIO?</span></h2>
+    <p class="contact-sub">Escríbenos por WhatsApp — sí, te responde el equipo, no un bot. Te mostramos el agente funcionando con la información de tu negocio.</p>
+    <a class="btn btn-solid btn-xl" href="https://wa.me/TUNUMERO?text=Hola%2C%20quiero%20ver%20Aluna%20en%20mi%20negocio" target="_blank" rel="noopener">
+      ESCRIBIR POR WHATSAPP →
+    </a>
+    <p class="contact-ph">⚠ Placeholder: reemplazar <code>TUNUMERO</code> por el número real (formato 57XXXXXXXXXX).</p>
+    <p class="contact-alt">¿Prefieres correo? <a href="mailto:TUCORREO@aluna.com.co">TUCORREO@aluna.com.co</a> <span class="contact-ph-inline">(placeholder)</span></p>
+    <p class="contact-legal">[Aviso de tratamiento de datos personales — texto pendiente de validación legal]</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>ALUNA<span class="nav-dot">▲</span> © 2026 · Hecho en Colombia</span>
+  <span class="footer-fine">Agente de IA sobre WhatsApp + CRM para PYMEs.</span>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
