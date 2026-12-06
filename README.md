@@ -1,9 +1,8 @@
-# Aluna — Landing
+# aluna-landing (archivado)
 
-Landing pública de Aluna (aluna-landing). HTML+CSS+JS vanilla, sin build.
+Landing v1 descartada. Aluna ahora es **Nudo**: el sitio vive en https://www.nudocol.com.
 
-- `index.html` / `styles.css` / `app.js` — la página.
-- `GRABACIONES.md` — videos pendientes de grabar y specs.
-- Deploy: GitHub Pages desde `main` (root).
-
-Placeholders a reemplazar: `TUNUMERO` (wa.me), `TUCORREO@aluna.com.co`, aviso legal de datos.
+GitHub Pages (rama `main`, raíz) sirve solo una redirección: `index.html` y `404.html` (cualquier
+subruta) con `meta refresh`, `link rel=canonical` y `location.replace` hacia https://www.nudocol.com.
+GitHub Pages no permite redirecciones 301 de servidor: esto es lo máximo posible ahí.
+La landing original queda en el historial de git (commit c0f0117).
